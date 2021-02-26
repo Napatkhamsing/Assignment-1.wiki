@@ -77,9 +77,6 @@
  
 ![](https://github.com/Napatkhamsing/Assignment-1/blob/main/image_jenkins/Picture21.png)
 
-![](https://github.com/Napatkhamsing/Assignment-1/blob/main/image_jenkins/Picture22.png)
-
-
 
 
 
